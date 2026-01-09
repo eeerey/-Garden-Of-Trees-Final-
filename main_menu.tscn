@@ -1,0 +1,158 @@
+[gd_scene load_steps=8 format=3 uid="uid://cdqcolp7pjafs"]
+
+[ext_resource type="Texture2D" uid="uid://6nbkrctgdvg3" path="res://asset/WhatsApp Image 2026-01-06 at 12.04.57.jpeg" id="1_06t4h"]
+[ext_resource type="Script" uid="uid://ctsmr71kplt5x" path="res://main_menu.gd" id="1_7vrkn"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7vrkn"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_fu7sn"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jix8l"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_glbon"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nlkkf"]
+content_margin_left = 50.0
+content_margin_top = 50.0
+content_margin_right = 50.0
+content_margin_bottom = 50.0
+bg_color = Color(0.243317, 0.385464, 0.246833, 0.8)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -6.0
+offset_top = -2.0
+offset_right = -2.0
+offset_bottom = -2.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_7vrkn")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 7.0
+offset_top = -1.0
+offset_right = 1154.0
+offset_bottom = 642.0
+texture = ExtResource("1_06t4h")
+expand_mode = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 0.145
+offset_left = 313.0
+offset_top = 283.0
+offset_right = 846.0
+offset_bottom = 440.04
+theme_override_constants/separation = -8
+
+[node name="StartButton" type="Button" parent="VBoxContainer"]
+custom_minimum_size = Vector2(100, 80)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.175541, 0.100454, 0, 1)
+theme_override_constants/h_separation = 100
+theme_override_constants/line_spacing = 20
+theme_override_font_sizes/font_size = 30
+theme_override_styles/focus = SubResource("StyleBoxEmpty_7vrkn")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_fu7sn")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_jix8l")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_glbon")
+text = "START"
+
+[node name="OptionButton" type="Button" parent="VBoxContainer"]
+custom_minimum_size = Vector2(100, 80)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.175541, 0.100454, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/focus = SubResource("StyleBoxEmpty_7vrkn")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_fu7sn")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_jix8l")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_glbon")
+text = "OPTION"
+
+[node name="ExitButton" type="Button" parent="VBoxContainer"]
+custom_minimum_size = Vector2(100, 80)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.175541, 0.100454, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/focus = SubResource("StyleBoxEmpty_7vrkn")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_fu7sn")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_jix8l")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_glbon")
+text = "EXIT"
+
+[node name="OptionMenu" type="ColorRect" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 47.0
+offset_top = 2.0
+offset_right = 1109.0
+offset_bottom = 644.0
+color = Color(0, 0, 0, 0.780392)
+
+[node name="PanelContainer" type="PanelContainer" parent="OptionMenu"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -407.5
+offset_top = -244.0
+offset_right = 407.5
+offset_bottom = 244.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_nlkkf")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="OptionMenu/PanelContainer"]
+layout_mode = 2
+theme_override_constants/separation = 30
+
+[node name="Label" type="Label" parent="OptionMenu/PanelContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 40
+text = "PENGATURAN"
+horizontal_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="OptionMenu/PanelContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_stretch_ratio = 0.0
+theme_override_constants/separation = 30
+
+[node name="Musik" type="Label" parent="OptionMenu/PanelContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "Musik"
+
+[node name="VolumeSlider" type="HSlider" parent="OptionMenu/PanelContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+size_flags_stretch_ratio = 7.3
+max_value = 1.0
+
+[node name="CheckButton" type="CheckButton" parent="OptionMenu/PanelContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="KembaliButton" type="Button" parent="OptionMenu/PanelContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 24
+text = "Kembali"
+
+[connection signal="pressed" from="VBoxContainer/StartButton" to="." method="_on_start_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/OptionButton" to="." method="_on_option_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/ExitButton" to="." method="_on_exit_button_pressed"]
+[connection signal="value_changed" from="OptionMenu/PanelContainer/VBoxContainer/HBoxContainer/VolumeSlider" to="." method="_on_volume_slider_value_changed"]
+[connection signal="toggled" from="OptionMenu/PanelContainer/VBoxContainer/CheckButton" to="." method="_on_check_button_toggled"]
+[connection signal="pressed" from="OptionMenu/PanelContainer/VBoxContainer/KembaliButton" to="." method="_on_kembali_button_pressed"]

@@ -1,0 +1,178 @@
+[gd_scene load_steps=6 format=3 uid="uid://cxn5gufy6r7nt"]
+
+[ext_resource type="PackedScene" uid="uid://bj3ovk16edgsr" path="res://inventory/apple_tree.tscn" id="1_tvybu"]
+[ext_resource type="PackedScene" uid="uid://cb30gln62p2y6" path="res://word.tscn" id="2_qt6nr"]
+[ext_resource type="PackedScene" uid="uid://dvyojukruxqh1" path="res://player.tscn" id="3_qt6nr"]
+[ext_resource type="Texture2D" uid="uid://b46qhixwl803u" path="res://asset/exit.jpg" id="4_fp1em"]
+[ext_resource type="Script" uid="uid://db3lxjp1oh5uc" path="res://exit_icon_button.gd" id="5_6gx7d"]
+
+[node name="final" type="Node2D"]
+
+[node name="player" parent="." instance=ExtResource("3_qt6nr")]
+position = Vector2(102, 10)
+
+[node name="apple_tree12" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(-108, 521)
+
+[node name="apple_tree11" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(-22, 528)
+
+[node name="apple_tree13" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(54, 527)
+
+[node name="apple_tree10" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(57, 461)
+
+[node name="apple_tree9" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(-22.6645, 461.253)
+
+[node name="apple_tree14" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(-110, 461)
+
+[node name="apple_tree8" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(371, -12)
+
+[node name="apple_tree7" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(-282, 78)
+
+[node name="apple_tree15" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(-245, -23)
+
+[node name="apple_tree6" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(174, -150)
+
+[node name="apple_tree5" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(269, -408)
+
+[node name="apple_tree4" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(-340, -188)
+
+[node name="apple_tree3" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(-91, -304)
+
+[node name="apple_tree2" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(-8, -357)
+
+[node name="word" parent="." instance=ExtResource("2_qt6nr")]
+position = Vector2(371, -9)
+
+[node name="apple_tree17" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(1144, 595)
+
+[node name="apple_tree21" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(1142, 716)
+
+[node name="apple_tree23" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(1142, 768)
+
+[node name="apple_tree25" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(1140, 822)
+
+[node name="apple_tree27" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(1143, 884)
+
+[node name="apple_tree29" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(1142, 941)
+
+[node name="apple_tree30" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(1192, 409)
+
+[node name="apple_tree28" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(1084, 941)
+
+[node name="apple_tree26" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(1085, 884)
+
+[node name="apple_tree24" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(1082, 822)
+
+[node name="apple_tree22" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(1084, 768)
+
+[node name="apple_tree20" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(1084, 716)
+
+[node name="apple_tree18" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(1084, 657)
+
+[node name="apple_tree19" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(1142, 657)
+
+[node name="apple_tree" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(1086, 595)
+
+[node name="apple_tree49" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(148, 654)
+
+[node name="apple_tree48" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(646, 450)
+
+[node name="apple_tree47" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(1064, 378)
+
+[node name="apple_tree46" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(1062, -93)
+
+[node name="apple_tree45" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(1003, -47)
+
+[node name="apple_tree44" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(1028, -395)
+
+[node name="apple_tree2" parent="apple_tree44" instance=ExtResource("1_tvybu")]
+position = Vector2(2, 107)
+
+[node name="apple_tree43" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(1160, -230)
+
+[node name="apple_tree42" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(1200, -113)
+
+[node name="apple_tree41" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(1080, -171)
+
+[node name="apple_tree40" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(1205, -316)
+
+[node name="apple_tree39" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(1093, -290)
+
+[node name="apple_tree38" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(1232, -224)
+
+[node name="apple_tree37" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(1181, -402)
+
+[node name="apple_tree36" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(1126, -407)
+
+[node name="apple_tree35" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(1184, 175)
+
+[node name="apple_tree34" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(1036, 54)
+
+[node name="apple_tree33" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(788, 119)
+
+[node name="apple_tree32" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(935, 891)
+
+[node name="apple_tree31" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(751, 820)
+
+[node name="apple_tree16" parent="." instance=ExtResource("1_tvybu")]
+position = Vector2(1018, 523)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="ExitIconButton" type="TextureButton" parent="CanvasLayer"]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -180.0
+offset_bottom = 180.0
+grow_horizontal = 0
+scale = Vector2(0.2, 0.2)
+texture_normal = ExtResource("4_fp1em")
+script = ExtResource("5_6gx7d")
